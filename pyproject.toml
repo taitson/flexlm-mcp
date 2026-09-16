@@ -23,7 +23,7 @@ dependencies = ["mcp>=1.2", "pydantic>=2"]
 flexlm-mcp = "flexlm_mcp.server:main"
 
 [project.urls]
-Homepage = "https://github.com/henriquetaitson/flexlm-mcp"
+Homepage = "https://github.com/taitson/flexlm-mcp"
 
 [tool.hatch.build.targets.wheel]
 packages = ["flexlm_mcp"]
