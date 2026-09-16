@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+# never commit real lmstat captures — they contain user names and hostnames
+captures/
+*.lmstat.txt

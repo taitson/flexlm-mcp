@@ -1,0 +1,85 @@
+lmutil - Copyright (c) 1989-2022 Flexera. All Rights Reserved.
+Flexible License Manager status on Mon 8/17/2026 11:29
+
+[Detecting lmgrd processes...]
+License server status: 27000@licsrv01
+    License file(s) on licsrv01: E:\License Server\license.dat:
+
+licsrv01: license server UP (MASTER) v11.19.0
+
+Vendor daemon status (on licsrv01):
+
+     acmelmd: UP v11.19.0
+Feature usage info:
+
+Users of CAD5000:  (Total of 10 licenses issued;  Total of 10 licenses in use)
+
+  "CAD5000" v2026.12, vendor: acmelmd, expiry: 31-dec-2026
+  floating license
+
+    alice WS-0101 WS-0101.0 (v2026.12) (licsrv01/27000 8801), start Wed 8/5 15:52  (linger: 7727858 / 8751540)
+    bob WS-0102 WS-0102.0 (v2026.12) (licsrv01/27000 8802), start Mon 8/10 10:21  (linger: 4784805 / 5396340)
+    carol WS-0103 WS-0103.0 (v2026.12) (licsrv01/27000 8803), start Mon 8/10 12:08  (linger: 7343544 / 7948680)
+    dave WS-0104 WS-0104.0 (v2026.12) (licsrv01/27000 8804), start Wed 8/12 9:55  (linger: 9927658 / 10367940)
+    erin WS-0105 WS-0105.0 (v2026.12) (licsrv01/27000 8805), start Thu 8/13 11:45  (linger: 2280667 / 2627940)
+    frank WS-0106 WS-0106.0 (v2026.12) (licsrv01/27000 8806), start Thu 8/13 15:41  (linger: 1656626 / 1987140)
+    frank WS-106 WS-106.0 (v2026.12) (licsrv01/27000 8807), start Thu 8/13 17:09  (linger: 2281063 / 2606280)
+    grace WS-0108 WS-0108.0 (v2026.12) (licsrv01/27000 8808), start Fri 8/14 9:58  (linger: 10103296 / 10367940)
+    heidi WS-0109 WS-0109.0 (v2026.12) (licsrv01/27000 8809), start Fri 8/14 16:58  (linger: 7640897 / 7880340)
+    ivan WS-0110 WS-0110.0 (v2026.12) (licsrv01/27000 8810), start Fri 8/14 17:10  (linger: 9000000 / 9500000)
+
+Users of CAD5000_checker:  (Total of 10 licenses issued;  Total of 9 licenses in use)
+
+  "CAD5000_checker" v2026.12, vendor: acmelmd, expiry: 31-dec-2026
+  floating license
+
+    alice WS-0101 WS-0101.0 (v1.0) (licsrv01/27000 9001), start Wed 8/5 15:52  (linger: 7727858 / 8751540)
+    bob WS-0102 WS-0102.0 (v1.0) (licsrv01/27000 9002), start Mon 8/10 10:21  (linger: 4784805 / 5396340)
+    carol WS-0103 WS-0103.0 (v1.0) (licsrv01/27000 9003), start Mon 8/10 12:08  (linger: 7343544 / 7948680)
+    dave WS-0104 WS-0104.0 (v1.0) (licsrv01/27000 9004), start Wed 8/12 9:55  (linger: 9927658 / 10367940)
+    erin WS-0105 WS-0105.0 (v1.0) (licsrv01/27000 9005), start Thu 8/13 11:45  (linger: 2280667 / 2627940)
+    frank WS-0106 WS-0106.0 (v1.0) (licsrv01/27000 9006), start Thu 8/13 15:41  (linger: 1656626 / 1987140)
+    grace WS-0108 WS-0108.0 (v1.0) (licsrv01/27000 9008), start Fri 8/14 9:58  (linger: 10103296 / 10367940)
+    heidi WS-0109 WS-0109.0 (v1.0) (licsrv01/27000 9009), start Fri 8/14 16:58  (linger: 7640897 / 7880340)
+    ivan WS-0110 WS-0110.0 (v1.0) (licsrv01/27000 9010), start Fri 8/14 17:10  (linger: 9000000 / 9500000)
+
+Users of CAD3000:  (Total of 20 licenses issued;  Total of 4 licenses in use)
+
+  "CAD3000" v2026.12, vendor: acmelmd, expiry: 31-dec-2026
+  floating license
+
+    judy WS-0201 WS-0201.0 (v2026.12) (licsrv01/27000 7001), start Mon 8/10 08:15  (linger: 600 / 900)
+    mallory WS-0202 WS-0202.0 (v2026.12) (licsrv01/27000 7002), start Mon 8/17 09:02  (linger: 880 / 900)
+    oscar WS-0203 WS-0203.0 (v2026.12) (licsrv01/27000 7003), start Mon 8/17 10:40  (linger: 895 / 900)
+    peggy WS-0204 WS-0204.0 (v2026.12) (licsrv01/27000 7004), start Mon 8/17 11:01  (linger: 899 / 900)
+
+Users of CAD3000_checker:  (Total of 20 licenses issued;  Total of 4 licenses in use)
+
+  "CAD3000_checker" v2026.12, vendor: acmelmd, expiry: 31-dec-2026
+  floating license
+
+    judy WS-0201 WS-0201.0 (v1.0) (licsrv01/27000 7101), start Mon 8/10 08:15  (linger: 600 / 900)
+    mallory WS-0202 WS-0202.0 (v1.0) (licsrv01/27000 7102), start Mon 8/17 09:02  (linger: 880 / 900)
+    oscar WS-0203 WS-0203.0 (v1.0) (licsrv01/27000 7103), start Mon 8/17 10:40  (linger: 895 / 900)
+    peggy WS-0204 WS-0204.0 (v1.0) (licsrv01/27000 7104), start Mon 8/17 11:01  (linger: 899 / 900)
+
+Users of visualizer_pro:  (Total of 15 licenses issued;  Total of 6 licenses in use)
+
+  "visualizer_pro" v2026.12, vendor: acmelmd, expiry: 31-dec-2026
+  floating license
+
+    alice WS-0101 WS-0101.0 (v1.0) (licsrv01/27000 5001), start Wed 8/5 15:53  (linger: 7727800 / 8751540)
+    bob WS-0102 WS-0102.0 (v1.0) (licsrv01/27000 5002), start Mon 8/10 10:22  (linger: 4784700 / 5396340)
+    judy WS-0201 WS-0201.0 (v1.0) (licsrv01/27000 5003), start Mon 8/10 08:16  (linger: 500 / 900)
+    trent WS-0301 WS-0301.0 (v1.0) (licsrv01/27000 5004), start Mon 8/17 08:00  (linger: 700 / 900)
+    victor WS-0302 WS-0302.0 (v1.0) (licsrv01/27000 5005), start Mon 8/17 08:30  (linger: 750 / 900)
+    walter WS-0303 WS-0303.0 (v1.0) (licsrv01/27000 5006), start Mon 8/17 09:00  (linger: 800 / 900)
+
+Users of file_translator:  (Total of 28 licenses issued;  Total of 0 licenses in use)
+
+Users of gateway_id:  (Total of 1000 licenses issued;  Total of 13 licenses in use)
+
+  "gateway_id" v2026.12, vendor: acmelmd, expiry: permanent(no expiration date)
+  floating license
+
+    alice WS-0101 WS-0101.0 (v1.0) (licsrv01/27000 3001), start Wed 8/5 15:52  (linger: 7727858 / 8751540)
