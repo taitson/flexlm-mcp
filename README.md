@@ -35,9 +35,15 @@ None of that shows on a utilization dashboard. It shows in the checkout lines, a
 
 ## Install
 
+Not on PyPI. Install it from GitHub:
+
 ```bash
-pip install flexlm-mcp        # or: pip install git+https://github.com/taitson/flexlm-mcp
+pip install git+https://github.com/taitson/flexlm-mcp
+# or, as an isolated tool with uv:
+uv tool install git+https://github.com/taitson/flexlm-mcp
 ```
+
+Either one installs the `flexlm-mcp` command that the configurations below call.
 
 You need `lmutil` (ships with every vendor's license server tools; for Siemens it is under `<NX install>\UGFLEXLM\lmutil.exe`).
 
